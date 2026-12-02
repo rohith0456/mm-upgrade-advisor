@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T18:45:50+00:00",
+    "generated_at": "2026-12-02T01:43:34+00:00",
     "generated_by": "scripts/update_versions.py",
-    "latest_version": "12.1.0",
-    "latest_esr": "11.7.15",
+    "latest_version": "12.1.1",
+    "latest_esr": "11.7.16",
     "source_urls": [
       "https://api.github.com/repos/mattermost/mattermost/releases?per_page=100",
       "https://raw.githubusercontent.com/mattermost/docs/main/source/upgrade/important-upgrade-notes.rst",
@@ -8250,6 +8250,19 @@
       "changelog_url": "https://docs.mattermost.com/install/self-managed-changelog.html"
     },
     {
+      "version": "11.7.16",
+      "release_type": "regular",
+      "release_date": "2026-12-01",
+      "headline": "",
+      "breaking_changes": [],
+      "upgrade_notes": "",
+      "min_pg_version": "14",
+      "min_mysql_version": null,
+      "security_fix_count": 1,
+      "download_url": "https://github.com/mattermost/mattermost/releases/tag/v11.7.16",
+      "changelog_url": "https://docs.mattermost.com/install/self-managed-changelog.html"
+    },
+    {
       "version": "11.8.0",
       "release_type": "regular",
       "release_date": "2026-06-09",
@@ -8562,6 +8575,19 @@
       "changelog_url": "https://docs.mattermost.com/install/self-managed-changelog.html"
     },
     {
+      "version": "12.0.3",
+      "release_type": "regular",
+      "release_date": "2026-12-01",
+      "headline": "",
+      "breaking_changes": [],
+      "upgrade_notes": "",
+      "min_pg_version": "15",
+      "min_mysql_version": null,
+      "security_fix_count": 1,
+      "download_url": "https://github.com/mattermost/mattermost/releases/tag/v12.0.3",
+      "changelog_url": "https://docs.mattermost.com/install/self-managed-changelog.html"
+    },
+    {
       "version": "12.1.0",
       "release_type": "regular",
       "release_date": "2026-11-05",
@@ -8572,6 +8598,19 @@
       "min_mysql_version": null,
       "security_fix_count": 0,
       "download_url": "https://github.com/mattermost/mattermost/releases/tag/v12.1.0",
+      "changelog_url": "https://docs.mattermost.com/install/self-managed-changelog.html"
+    },
+    {
+      "version": "12.1.1",
+      "release_type": "regular",
+      "release_date": "2026-12-01",
+      "headline": "",
+      "breaking_changes": [],
+      "upgrade_notes": "",
+      "min_pg_version": "15",
+      "min_mysql_version": null,
+      "security_fix_count": 1,
+      "download_url": "https://github.com/mattermost/mattermost/releases/tag/v12.1.1",
       "changelog_url": "https://docs.mattermost.com/install/self-managed-changelog.html"
     }
   ],
