@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T17:54:43+00:00",
+    "generated_at": "2026-12-09T20:16:46+00:00",
     "generated_by": "scripts/update_versions.py",
     "latest_version": "12.1.1",
     "latest_esr": "11.7.16",
